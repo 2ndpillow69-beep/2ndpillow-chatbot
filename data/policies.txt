@@ -9,18 +9,18 @@ SHIPPING:
 - Shipping charge: Standard shipping applies below free-shipping threshold
 - Free shipping above: Rs. 500
 - Courier partners: Leading pan-India discreet courier partners
-- Tracking: Tracking link email/SMS par aave che once shipped
+- Tracking: Tracking link is sent via email/SMS once shipped
 
 PAYMENT:
 - Methods: UPI, Credit/Debit Cards, Net Banking, Cash on Delivery (COD)
 - COD available: yes (across most serviceable pin codes in India)
 
 PACKAGING AND PRIVACY:
-- Plain discreet box, product naam bahar lakhelu nathi: yes (100% plain unmarked brown outer box, zero product/brand hints)
+- Plain discreet box, no product name on outside: yes (100% plain unmarked brown outer box, zero product/brand hints)
 - Billing name on statement: Neutral billing name (no adult product mention)
 
 RETURNS AND EXCHANGE:
-- Hygiene reason thi opened products return nathi thata: yes (only sealed, unopened items or verified manufacturing defects are eligible)
+- Due to hygiene reasons, opened products cannot be returned: yes (only sealed, unopened items or verified manufacturing defects are eligible)
 - Damaged or wrong item: Report within 48 hours of delivery with unboxing video/photos via support or human handoff form
 - Refund time: 5-7 business days after inspection/approval
 
