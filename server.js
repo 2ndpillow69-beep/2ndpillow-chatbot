@@ -43,6 +43,14 @@ const apiLimiter = rateLimit({
   message: { error: 'Too many requests. Please wait a minute and try again.' }
 });
 
+app.get('/', (_req, res) => {
+  res.json({
+    ok: true,
+    service: '2ndpillow-ai-chatbot-backend',
+    status: 'running'
+  });
+});
+
 app.get('/health', (_req, res) => {
   res.json({
     ok: true,
