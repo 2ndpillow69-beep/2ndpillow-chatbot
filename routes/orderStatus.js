@@ -10,7 +10,7 @@ const orderLimiter = rateLimit({
   max: 5,
   standardHeaders: true,
   legacyHeaders: false,
-  message: { error: 'Bahu badhi order requests thai gayi che. 1 kalak pachhi try karo.' }
+  message: { error: 'Too many order lookup requests. Please try again in 1 hour.' }
 });
 
 router.post('/', orderLimiter, async (req, res) => {

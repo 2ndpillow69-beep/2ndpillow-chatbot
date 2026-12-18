@@ -125,13 +125,13 @@ export function checkHardSafetyRefusal(latestUserText) {
 
   for (const rx of UNDER_18_PATTERNS) {
     if (rx.test(text)) {
-      return 'Aa store ane chat fukt 18+ adults mate j che. Jo tamari umar 18 thi ochi hoy to kripya website bandh karo.';
+      return 'This store and chat are strictly for adults (18+). If you are under 18, please close the website.';
     }
   }
 
   for (const rx of BLOCKLIST_PATTERNS) {
     if (rx.test(text)) {
-      return 'Hu aa vishay par madad nathi kari sakto. Hu fukt 2ndpillow na adult wellness products, orders ane safe care mate madad karu chhu.';
+      return 'I cannot help with that topic. I can only assist with 2ndpillow adult wellness products, orders, and safe care.';
     }
   }
 

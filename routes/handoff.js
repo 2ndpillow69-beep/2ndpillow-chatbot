@@ -27,7 +27,7 @@ router.post('/', async (req, res) => {
 
   if (!smtpHost || !smtpUser || !smtpPass || !supportEmail) {
     return res.status(503).json({
-      error: 'Support email abhi configured nathi. Kripya website na Contact Us page par message karo.'
+      error: 'Support email is not configured right now. Please message us via the Contact Us page on our website.'
     });
   }
 
@@ -61,11 +61,11 @@ router.post('/', async (req, res) => {
     // Do NOT log personal details
     return res.json({
       ok: true,
-      message: 'Tamari request amari team ne mokli didhi che. Amari team jaldi thi tamaro sampark karse.'
+      message: 'Your request has been sent to our team. We will get back to you shortly.'
     });
   } catch {
     return res.status(500).json({
-      error: 'Message mokalva ma problem aavyo. Kripya thodi var pachhi try karo.'
+      error: 'Unable to send your message right now. Please try again in a moment.'
     });
   }
 });

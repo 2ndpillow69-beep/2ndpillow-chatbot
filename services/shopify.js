@@ -151,13 +151,13 @@ export async function lookupVerifiedOrderStatus(orderNumber, email) {
   const adminToken = (process.env.SHOPIFY_ADMIN_TOKEN || '').trim();
 
   if (!domain || !adminToken) {
-    return { ok: false, matched: false, message: 'Order lookup abhi configured nathi. Kripya Talk to a human use karo.' };
+    return { ok: false, matched: false, message: 'Order lookup is not configured right now. Please use Talk to a human.' };
   }
 
   const cleanOrder = String(orderNumber || '').trim().replace(/^#/, '');
   const cleanEmail = String(email || '').trim().toLowerCase();
   if (!cleanOrder || !cleanEmail) {
-    return { ok: true, matched: false, message: 'Details match nahi thaya.' };
+    return { ok: true, matched: false, message: 'Order details did not match.' };
   }
 
   try {
@@ -170,13 +170,13 @@ export async function lookupVerifiedOrderStatus(orderNumber, email) {
     });
 
     if (!res.ok) {
-      return { ok: false, matched: false, message: 'Order check karva ma problem aavyo. Thodi var pachhi try karo.' };
+      return { ok: false, matched: false, message: 'Unable to check your order right now. Please try again in a moment.' };
     }
 
     const data = await res.json();
     const order = Array.isArray(data?.orders) ? data.orders[0] : null;
     if (!order || String(order.email || '').trim().toLowerCase() !== cleanEmail) {
-      return { ok: true, matched: false, message: 'Details match nahi thaya.' };
+      return { ok: true, matched: false, message: 'Order details did not match.' };
     }
 
     const firstFulfillment = Array.isArray(order.fulfillments) ? order.fulfillments[0] : null;

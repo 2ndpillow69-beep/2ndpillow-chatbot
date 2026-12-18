@@ -15,7 +15,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
 
 const FALLBACK_MESSAGE =
-  'Thodi technical problem che, please thodi var pachhi try karo ke amne WhatsApp karo.';
+  'Sorry, there was a temporary technical issue. Please try again in a moment or reach out to our support team.';
 
 async function loadPromptAndPolicies() {
   const [sysRaw, polRaw] = await Promise.all([
@@ -40,7 +40,7 @@ router.post('/', async (req, res) => {
   const sessionCheck = checkAndIncrementSessionLimit(sessionId);
   if (!sessionCheck.allowed) {
     return res.status(429).json({
-      error: 'Aaj mate chat limit puri thay gayi che. Kal try karo ke Talk to a human use karo.'
+      error: 'Daily chat limit reached for today. Please try again tomorrow or use Talk to a human.'
     });
   }
 
